@@ -2,6 +2,10 @@
 
 What changed in the lab, newest first, found by comparing each night's snapshot with the one before.
 
+## 2026-11-29
+
+- Incident: jarvis-snapshot failed on pve (exit-code)
+
 ## 2026-11-28
 
 - Incident: jarvis-snapshot failed on pve (exit-code)
