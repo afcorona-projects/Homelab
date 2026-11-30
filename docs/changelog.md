@@ -2,6 +2,12 @@
 
 What changed in the lab, newest first, found by comparing each night's snapshot with the one before.
 
+## 2026-11-30
+
+- Proxmox VE on pve updated: 9.2.32 → 9.3.1
+- Incident: jarvis-snapshot failed on pve (exit-code)
+- Incident: pve-cluster failed on pve2 (timeout)
+
 ## 2026-11-29
 
 - Incident: jarvis-snapshot failed on pve (exit-code)
@@ -118,7 +124,7 @@ What changed in the lab, newest first, found by comparing each night's snapshot 
 
 ## 2026-11-10
 
-- New Caddy site: abs.example.com → lan-host-1:13378
+- New Caddy site: abs.example.com → lan-host-2:13378
 
 ## 2026-11-09
 

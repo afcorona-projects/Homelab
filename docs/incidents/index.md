@@ -4,6 +4,8 @@ OOM kills and failed services Jarvis found in Loki, newest first. Each one is wr
 
 | When | What | Where |
 |---|---|---|
+| Nov 29, 2026 4:55 PM | [pve-cluster failed on pve2 (timeout)](2026-11-29-1655-pve-cluster-failed.md) | pve2 |
+| Nov 29, 2026 5:45 AM | [jarvis-snapshot failed on pve (exit-code)](2026-11-29-0545-jarvis-snapshot-failed.md) | pve |
 | Nov 28, 2026 5:45 AM | [jarvis-snapshot failed on pve (exit-code)](2026-11-28-0545-jarvis-snapshot-failed.md) | pve |
 | Nov 27, 2026 1:09 PM | [hb-dv-build failed on encoder (exit-code)](2026-11-27-1309-hb-dv-build-failed.md) | encoder |
 | Nov 27, 2026 5:45 AM | [jarvis-snapshot failed on pve (exit-code)](2026-11-27-0545-jarvis-snapshot-failed.md) | pve |
