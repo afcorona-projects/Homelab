@@ -4,14 +4,14 @@
 
     These pages document a home lab and are written every night by Jarvis, a self-hosted assistant that reads Proxmox, TrueNAS, Uptime Kuma, Caddy and Loki. This copy is published from the private one: LAN addresses are swapped for machine names, the home domain is example.com, and private notes stay at home.
 
-Jarvis keeps these pages up to date from the lab itself. Last run: **Nov 30, 2026 5:15 AM**.
+Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 01, 2026 5:15 AM**.
 
 ## Right now
 
 - **21** of 27 containers and VMs running
 - **28** of 29 Uptime Kuma monitors up
-- Proxmox host **pve**: Proxmox VE 9.3.1, up 4d 4h, RAM 32.5 GB of 91.7 GB
-- TrueNAS pools: Safety 62%, protected 32%, tank 93%, tank2 54%
+- Proxmox host **pve**: Proxmox VE 9.3.1, up 5d 4h, RAM 43.3 GB of 91.7 GB
+- TrueNAS pools: Safety 62%, protected 32%, tank 92%, tank2 56%
 
 !!! warning "Needs a look"
 
@@ -19,7 +19,11 @@ Jarvis keeps these pages up to date from the lab itself. Last run: **Nov 30, 202
 
 ## This week in the lab
 
-The Proxmox VE host was upgraded from version 9.2.32 to 9.3.1, the kernel on pve was updated, and a new container named dispatcharr was added while the AI container was removed. Multiple incidents occurred including repeated failures of jarvis-snapshot and hb-dv-build, an OOM kill affecting llama-server, and a timeout on the pve-cluster service.
+The week was marked by persistent failures of the jarvis-snapshot job on the pve host and a timeout on the pve-cluster on pve2, alongside a failed build on the encoder. A new container named dispatcharr was added, while the Proxmox VE host received a major update from version 9.2.32 to 9.3.1 and a kernel update.
+
+**2026-12-01**
+
+- Incident: jarvis-snapshot failed on pve (exit-code)
 
 **2026-11-30**
 
@@ -49,9 +53,3 @@ The Proxmox VE host was upgraded from version 9.2.32 to 9.3.1, the kernel on pve
 
 - New container: CT 138 dispatcharr at dispatcharr
 - Incident: scrypted failed on scrypted (exit-code)
-
-**2026-11-23**
-
-- Removed: CT 127 AI
-- New Caddy site: rom.example.com → romm
-- Incident: OOM kill: llama-server in CT 137
