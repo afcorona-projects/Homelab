@@ -1,6 +1,6 @@
 # Network and routes
 
-Caddy (CT 101) sites, from the copy of its Caddyfile taken Dec 01, 2026 5:10 AM.
+Caddy (CT 101) sites, from the copy of its Caddyfile taken Dec 02, 2026 5:10 AM.
 
 ```mermaid
 flowchart LR
@@ -54,12 +54,11 @@ flowchart LR
 | Jellyfin | http://jellyfin:8096 | up | [CT 109 jellyfin](guests/ct-109.md) |
 | Jellyseerr | http://lan-host-5:5055 | up |  |
 | Komga | http://lan-host-6:25600 | up |  |
-| llama-ai | http://lan-host-7:8080/health | down |  |
 | Loki | http://lan-host-4:3100/ready | up |  |
 | n8n | http://n8n:5678/healthz | up | [CT 128 n8n](guests/ct-128.md) |
-| Navidrome | http://lan-host-8:4533 | up |  |
-| ntfy | http://lan-host-9/v1/health | up |  |
-| ntfy | http://lan-host-9 | up |  |
+| Navidrome | http://lan-host-7:4533 | up |  |
+| ntfy | http://lan-host-8/v1/health | up |  |
+| ntfy | http://lan-host-8 | up |  |
 | openwebui | http://openwebui:8080/health | up | [CT 130 openwebui](guests/ct-130.md) |
 | openwebui-https | https://jarvis.example.com | up |  |
 | plex | http://plex:32400/identity | up | [CT 108 plex](guests/ct-108.md) |
@@ -71,5 +70,5 @@ flowchart LR
 | sabnzbd | http://arr:8085 | up | [VM 200 arr](guests/vm-200.md) |
 | SearXNG | http://searxng:8888/healthz | up | [CT 132 searxng](guests/ct-132.md) |
 | sonarr | http://arr:8989 | up | [VM 200 arr](guests/vm-200.md) |
-| Tautulli | http://lan-host-10:8181 | up |  |
+| Tautulli | http://lan-host-9:8181 | up |  |
 | UniFi OS | https://unifi-os-server:11443 | up | [CT 120 unifi-os-server](guests/ct-120.md) |
