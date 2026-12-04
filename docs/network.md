@@ -1,6 +1,6 @@
 # Network and routes
 
-Caddy (CT 101) sites, from the copy of its Caddyfile taken Dec 03, 2026 5:10 AM.
+Caddy (CT 101) sites, from the copy of its Caddyfile taken Dec 04, 2026 5:10 AM.
 
 ```mermaid
 flowchart LR
@@ -10,7 +10,7 @@ flowchart LR
   nrom_example_com["rom.example.com"] --> caddy
   caddy --> nromm["CT 116 romm<br/>romm"]
   nabs_example_com["abs.example.com"] --> caddy
-  caddy --> nlan_host_2_13378["lan-host-2:13378"]
+  caddy --> nlan_host_3_13378["lan-host-3:13378"]
   nha_example_com["ha.example.com"] --> caddy
   caddy --> nha_80["VM 203 ha<br/>ha:80"]
   nfrigate_example_com["frigate.example.com"] --> caddy
@@ -18,21 +18,24 @@ flowchart LR
   njarvis_example_com["jarvis.example.com"] --> caddy
   caddy --> nopenwebui_8080["CT 130 openwebui<br/>openwebui:8080"]
   nprr_example_com["prr.example.com"] --> caddy
-  caddy --> nlan_host_3_5055["lan-host-3:5055"]
+  caddy --> nlan_host_4_5055["lan-host-4:5055"]
   ndocs_example_com["docs.example.com"] --> caddy
   caddy --> nforgejo_80["CT 135 forgejo<br/>forgejo:80"]
+  nrecipes_example_com["recipes.example.com"] --> caddy
+  caddy --> nlan_host_2_9000["lan-host-2:9000"]
 ```
 
 | Name | Goes to | Machine | Notes |
 |---|---|---|---|
 | jf.example.com | jellyfin:8096 | [CT 109 jellyfin](guests/ct-109.md) |  |
 | rom.example.com | romm | [CT 116 romm](guests/ct-116.md) |  |
-| abs.example.com | lan-host-2:13378 |  |  |
+| abs.example.com | lan-host-3:13378 |  |  |
 | ha.example.com | ha:80 | [VM 203 ha](guests/vm-203.md) | home only, DNS challenge |
 | frigate.example.com | frigate:8971 | [CT 119 frigate](guests/ct-119.md) | home only, DNS challenge |
 | jarvis.example.com | openwebui:8080 | [CT 130 openwebui](guests/ct-130.md) | home only, DNS challenge |
-| prr.example.com | lan-host-3:5055 |  |  |
+| prr.example.com | lan-host-4:5055 |  |  |
 | docs.example.com | forgejo:80 | [CT 135 forgejo](guests/ct-135.md) | home only, DNS challenge |
+| recipes.example.com | lan-host-2:9000 |  |  |
 
 ## DNS overrides (Unbound on OPNsense)
 
@@ -47,22 +50,22 @@ flowchart LR
 | bazarr | http://arr:6767 | up | [VM 200 arr](guests/vm-200.md) |
 | ErsatzTV | http://ersatztv:8409 | up | [CT 124 ersatztv](guests/ct-124.md) |
 | Frigate | http://frigate:5000 | up | [CT 119 frigate](guests/ct-119.md) |
-| Grafana | http://lan-host-4:3000 | up |  |
+| Grafana | http://lan-host-5:3000 | up |  |
 | Home Assistant | http://ha | up | [VM 203 ha](guests/vm-203.md) |
 | Jarvis bot Discord | http://debian:8099/health | up | [CT 136 debian](guests/ct-136.md) |
 | jarvis-mcp | http://jarvis:8000/health | up | [CT 131 jarvis](guests/ct-131.md) |
 | Jellyfin | http://jellyfin:8096 | up | [CT 109 jellyfin](guests/ct-109.md) |
-| Jellyseerr | http://lan-host-5:5055 | up |  |
-| Komga | http://lan-host-6:25600 | up |  |
-| Loki | http://lan-host-4:3100/ready | up |  |
+| Jellyseerr | http://lan-host-6:5055 | up |  |
+| Komga | http://lan-host-7:25600 | up |  |
+| Loki | http://lan-host-5:3100/ready | up |  |
 | n8n | http://n8n:5678/healthz | up | [CT 128 n8n](guests/ct-128.md) |
-| Navidrome | http://lan-host-7:4533 | up |  |
-| ntfy | http://lan-host-8/v1/health | up |  |
-| ntfy | http://lan-host-8 | up |  |
+| Navidrome | http://lan-host-8:4533 | up |  |
+| ntfy | http://lan-host-9/v1/health | up |  |
+| ntfy | http://lan-host-9 | up |  |
 | openwebui | http://openwebui:8080/health | up | [CT 130 openwebui](guests/ct-130.md) |
 | openwebui-https | https://jarvis.example.com | up |  |
 | plex | http://plex:32400/identity | up | [CT 108 plex](guests/ct-108.md) |
-| Plexseerr | http://lan-host-3:5055 | up |  |
+| Plexseerr | http://lan-host-4:5055 | up |  |
 | prowlarr | http://arr:9696 | up | [VM 200 arr](guests/vm-200.md) |
 | qbittorrent | http://arr:8080 | up | [VM 200 arr](guests/vm-200.md) |
 | radarr | http://arr:7878 | up | [VM 200 arr](guests/vm-200.md) |
@@ -70,5 +73,5 @@ flowchart LR
 | sabnzbd | http://arr:8085 | up | [VM 200 arr](guests/vm-200.md) |
 | SearXNG | http://searxng:8888/healthz | up | [CT 132 searxng](guests/ct-132.md) |
 | sonarr | http://arr:8989 | up | [VM 200 arr](guests/vm-200.md) |
-| Tautulli | http://lan-host-9:8181 | up |  |
+| Tautulli | http://lan-host-10:8181 | up |  |
 | UniFi OS | https://unifi-os-server:11443 | up | [CT 120 unifi-os-server](guests/ct-120.md) |

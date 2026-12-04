@@ -2,6 +2,12 @@
 
 What changed in the lab, newest first, found by comparing each night's snapshot with the one before.
 
+## 2026-12-04
+
+- New Caddy site: recipes.example.com → lan-host-2:9000
+- Backup job backup-3b30127f-7238 changed (now 2:00 to pbs)
+- Incident: jarvis-snapshot failed on pve (exit-code)
+
 ## 2026-12-03
 
 - Incident: jarvis-snapshot failed on pve (exit-code)
@@ -137,7 +143,7 @@ What changed in the lab, newest first, found by comparing each night's snapshot 
 
 ## 2026-11-10
 
-- New Caddy site: abs.example.com → lan-host-2:13378
+- New Caddy site: abs.example.com → lan-host-3:13378
 
 ## 2026-11-09
 

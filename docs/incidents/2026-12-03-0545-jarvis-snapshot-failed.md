@@ -1,0 +1,1 @@
+--8<-- "incidents/2026-12-03-0545-jarvis-snapshot-failed.md"
