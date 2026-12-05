@@ -2,6 +2,11 @@
 
 What changed in the lab, newest first, found by comparing each night's snapshot with the one before.
 
+## 2026-12-05
+
+- Kernel on pve: Linux 7.0.14-30-pve → Linux 7.0.14-31-pve
+- Incident: bd6890ba914464281443b114c638d97ba040751c5d0b168cdcdec79ae36da3bf-17b1cce9deea6bab failed on unifi-os-server (exit-code)
+
 ## 2026-12-04
 
 - New Caddy site: recipes.example.com → lan-host-2:9000

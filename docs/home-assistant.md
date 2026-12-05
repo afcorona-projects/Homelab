@@ -24,9 +24,9 @@ ai_task, air_quality, alarm_control_panel, analytics, api, apple_tv, application
 | sun | 1 |
 | device_tracker | 1 |
 | notify | 1 |
+| todo | 1 |
 | tts | 1 |
 | media_player | 1 |
 | remote | 1 |
-| todo | 1 |
 | weather | 1 |
 | camera | 1 |

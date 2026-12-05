@@ -4,20 +4,31 @@
 
     These pages document a home lab and are written every night by Jarvis, a self-hosted assistant that reads Proxmox, TrueNAS, Uptime Kuma, Caddy and Loki. This copy is published from the private one: LAN addresses are swapped for machine names, the home domain is example.com, and private notes stay at home.
 
-Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 04, 2026 5:15 AM**.
+Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 05, 2026 5:15 AM**.
 
 ## Right now
 
-- **22** of 27 containers and VMs running
-- **28** of 28 Uptime Kuma monitors up
-- Proxmox host **pve**: Proxmox VE 9.3.1, up 8d 4h, RAM 50.2 GB of 91.7 GB
-- TrueNAS pools: Safety 66%, protected 32%, tank 92%, tank2 56%
+- **21** of 27 containers and VMs running
+- **23** of 28 Uptime Kuma monitors up
+- Proxmox host **pve**: Proxmox VE 9.3.1, up 2h 3m, RAM 29.6 GB of 91.7 GB
+- TrueNAS pools: Safety 72%, protected 32%, tank 92%, tank2 56%
 
-Nothing needs a look.
+!!! warning "Needs a look"
+
+    - Uptime Kuma: bazarr is down
+    - Uptime Kuma: qbittorrent is down
+    - Uptime Kuma: radarr is down
+    - Uptime Kuma: sabnzbd is down
+    - Uptime Kuma: sonarr is down
 
 ## This week in the lab
 
-A new Caddy site was added for recipes.example.com and a backup job schedule was adjusted, while the Uptime Kuma monitor for llama-ai was removed. The week was dominated by recurring failures of the jarvis-snapshot job on pve and an initial timeout on the pve-cluster, with a Proxmox VE update applied on November 30th.
+The Proxmox VE node received a major update from version 9.2.32 to 9.3.1, and a new Caddy site was configured to route traffic from recipes.example.com to a specific internal IP. A backup schedule adjustment was made for job backup-3b30127f-7238, while a Uptime Kuma monitor was removed for llama-ai. Multiple jarvis-snapshot incidents failed on pve with an exit code over the last several days, and a separate timeout error occurred on pve2 regarding the pve-cluster job. Additionally, a unifi-os-server deployment failed on the specified container, and an hb-dv-build task failed on the encoder node.
+
+**2026-12-05**
+
+- Kernel on pve: Linux 7.0.14-30-pve → Linux 7.0.14-31-pve
+- Incident: bd6890ba914464281443b114c638d97ba040751c5d0b168cdcdec79ae36da3bf-17b1cce9deea6bab failed on unifi-os-server (exit-code)
 
 **2026-12-04**
 
@@ -52,7 +63,3 @@ A new Caddy site was added for recipes.example.com and a backup job schedule was
 
 - Incident: jarvis-snapshot failed on pve (exit-code)
 - Incident: hb-dv-build failed on encoder (exit-code)
-
-**2026-11-27**
-
-- Incident: jarvis-snapshot failed on pve (exit-code)
