@@ -4,26 +4,26 @@
 
     These pages document a home lab and are written every night by Jarvis, a self-hosted assistant that reads Proxmox, TrueNAS, Uptime Kuma, Caddy and Loki. This copy is published from the private one: LAN addresses are swapped for machine names, the home domain is example.com, and private notes stay at home.
 
-Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 05, 2026 5:15 AM**.
+Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 06, 2026 5:15 AM**.
 
 ## Right now
 
-- **21** of 27 containers and VMs running
-- **23** of 28 Uptime Kuma monitors up
-- Proxmox host **pve**: Proxmox VE 9.3.1, up 2h 3m, RAM 29.6 GB of 91.7 GB
-- TrueNAS pools: Safety 72%, protected 32%, tank 92%, tank2 56%
+- **22** of 28 containers and VMs running
+- **28** of 28 Uptime Kuma monitors up
+- Proxmox host **pve**: Proxmox VE 9.3.1, up 13h 29m, RAM 66.2 GB of 91.7 GB
+- TrueNAS pools: Safety 73%, protected 32%, tank 92%, tank2 58%
 
-!!! warning "Needs a look"
-
-    - Uptime Kuma: bazarr is down
-    - Uptime Kuma: qbittorrent is down
-    - Uptime Kuma: radarr is down
-    - Uptime Kuma: sabnzbd is down
-    - Uptime Kuma: sonarr is down
+Nothing needs a look.
 
 ## This week in the lab
 
-The Proxmox VE node received a major update from version 9.2.32 to 9.3.1, and a new Caddy site was configured to route traffic from recipes.example.com to a specific internal IP. A backup schedule adjustment was made for job backup-3b30127f-7238, while a Uptime Kuma monitor was removed for llama-ai. Multiple jarvis-snapshot incidents failed on pve with an exit code over the last several days, and a separate timeout error occurred on pve2 regarding the pve-cluster job. Additionally, a unifi-os-server deployment failed on the specified container, and an hb-dv-build task failed on the encoder node.
+A new VM named VM 205 ES was added on es, the Proxmox VE host was updated from 9.2.32 to 9.3.1, and a new Caddy site was configured for recipes.example.com. Multiple incidents occurred including repeated failures of jarvis-snapshot on the Proxmox host, timeouts on the pve-cluster, and exit-code errors on Unifi and Frigate services.
+
+**2026-12-06**
+
+- New VM: VM 205 ES at es
+- Incident: frigate failed on frigate (timeout), and 2 other services
+- Incident: bd6890ba914464281443b114c638d97ba040751c5d0b168cdcdec79ae36da3bf-2e5a47a102a00323 failed on unifi-os-server (exit-code)
 
 **2026-12-05**
 
@@ -58,8 +58,3 @@ The Proxmox VE node received a major update from version 9.2.32 to 9.3.1, and a 
 **2026-11-29**
 
 - Incident: jarvis-snapshot failed on pve (exit-code)
-
-**2026-11-28**
-
-- Incident: jarvis-snapshot failed on pve (exit-code)
-- Incident: hb-dv-build failed on encoder (exit-code)

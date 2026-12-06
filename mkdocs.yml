@@ -70,6 +70,7 @@ nav:
     - "VM 202 AMP-T1": guests/vm-202.md
     - "VM 203 ha": guests/vm-203.md
     - "VM 204 Amp-T1": guests/vm-204.md
+    - "VM 205 ES": guests/vm-205.md
     - "VM 207 gtafivem": guests/vm-207.md
     - "VM 208 MW3": guests/vm-208.md
   - Proxmox host: host.md

@@ -4,6 +4,8 @@ OOM kills and failed services Jarvis found in Loki, newest first. Each one is wr
 
 | When | What | Where |
 |---|---|---|
+| Dec 05, 2026 5:15 PM | [bd6890ba914464281443b114c638d97ba040751c5d0b168cdcdec79ae36da3bf-2e5a47a102a00323 failed on unifi-os-server (exit-code)](2026-12-05-1715-bd6890ba914464281443b114c638d97ba040751c.md) | unifi-os-server |
+| Dec 05, 2026 3:33 PM | [frigate failed on frigate (timeout), and 2 other services](2026-12-05-1533-frigate-failed.md) | frigate, pve, unifi-os-server |
 | Dec 05, 2026 3:13 AM | [bd6890ba914464281443b114c638d97ba040751c5d0b168cdcdec79ae36da3bf-17b1cce9deea6bab failed on unifi-os-server (exit-code)](2026-12-05-0313-bd6890ba914464281443b114c638d97ba040751c.md) | unifi-os-server |
 | Dec 03, 2026 5:45 AM | [jarvis-snapshot failed on pve (exit-code)](2026-12-03-0545-jarvis-snapshot-failed.md) | pve |
 | Dec 02, 2026 5:45 AM | [jarvis-snapshot failed on pve (exit-code)](2026-12-02-0545-jarvis-snapshot-failed.md) | pve |

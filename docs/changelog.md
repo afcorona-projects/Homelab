@@ -2,6 +2,12 @@
 
 What changed in the lab, newest first, found by comparing each night's snapshot with the one before.
 
+## 2026-12-06
+
+- New VM: VM 205 ES at es
+- Incident: frigate failed on frigate (timeout), and 2 other services
+- Incident: bd6890ba914464281443b114c638d97ba040751c5d0b168cdcdec79ae36da3bf-2e5a47a102a00323 failed on unifi-os-server (exit-code)
+
 ## 2026-12-05
 
 - Kernel on pve: Linux 7.0.14-30-pve → Linux 7.0.14-31-pve

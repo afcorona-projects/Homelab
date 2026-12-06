@@ -1,6 +1,6 @@
 # Network and routes
 
-Caddy (CT 101) sites, from the copy of its Caddyfile taken Dec 05, 2026 5:10 AM.
+Caddy (CT 101) sites, from the copy of its Caddyfile taken Dec 06, 2026 5:10 AM.
 
 ```mermaid
 flowchart LR
@@ -47,7 +47,7 @@ flowchart LR
 
 | Monitor | Address | Status | Machine |
 |---|---|---|---|
-| bazarr | http://arr:6767 | down | [VM 200 arr](guests/vm-200.md) |
+| bazarr | http://arr:6767 | up | [VM 200 arr](guests/vm-200.md) |
 | ErsatzTV | http://ersatztv:8409 | up | [CT 124 ersatztv](guests/ct-124.md) |
 | Frigate | http://frigate:5000 | up | [CT 119 frigate](guests/ct-119.md) |
 | Grafana | http://lan-host-5:3000 | up |  |
@@ -67,11 +67,11 @@ flowchart LR
 | plex | http://plex:32400/identity | up | [CT 108 plex](guests/ct-108.md) |
 | Plexseerr | http://lan-host-4:5055 | up |  |
 | prowlarr | http://arr:9696 | up | [VM 200 arr](guests/vm-200.md) |
-| qbittorrent | http://arr:8080 | down | [VM 200 arr](guests/vm-200.md) |
-| radarr | http://arr:7878 | down | [VM 200 arr](guests/vm-200.md) |
+| qbittorrent | http://arr:8080 | up | [VM 200 arr](guests/vm-200.md) |
+| radarr | http://arr:7878 | up | [VM 200 arr](guests/vm-200.md) |
 | romm | http://romm | up | [CT 116 romm](guests/ct-116.md) |
-| sabnzbd | http://arr:8085 | down | [VM 200 arr](guests/vm-200.md) |
+| sabnzbd | http://arr:8085 | up | [VM 200 arr](guests/vm-200.md) |
 | SearXNG | http://searxng:8888/healthz | up | [CT 132 searxng](guests/ct-132.md) |
-| sonarr | http://arr:8989 | down | [VM 200 arr](guests/vm-200.md) |
+| sonarr | http://arr:8989 | up | [VM 200 arr](guests/vm-200.md) |
 | Tautulli | http://lan-host-10:8181 | up |  |
 | UniFi OS | https://unifi-os-server:11443 | up | [CT 120 unifi-os-server](guests/ct-120.md) |
