@@ -4,20 +4,20 @@
 
     These pages document a home lab and are written every night by Jarvis, a self-hosted assistant that reads Proxmox, TrueNAS, Uptime Kuma, Caddy and Loki. This copy is published from the private one: LAN addresses are swapped for machine names, the home domain is example.com, and private notes stay at home.
 
-Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 06, 2026 5:15 AM**.
+Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 07, 2026 5:15 AM**.
 
 ## Right now
 
 - **22** of 28 containers and VMs running
 - **28** of 28 Uptime Kuma monitors up
-- Proxmox host **pve**: Proxmox VE 9.3.1, up 13h 29m, RAM 66.2 GB of 91.7 GB
-- TrueNAS pools: Safety 73%, protected 32%, tank 92%, tank2 58%
+- Proxmox host **pve**: Proxmox VE 9.3.1, up 1d 13h, RAM 56.4 GB of 91.7 GB
+- TrueNAS pools: Safety 73%, protected 32%, tank 91%, tank2 58%
 
 Nothing needs a look.
 
 ## This week in the lab
 
-A new VM named VM 205 ES was added on es, the Proxmox VE host was updated from 9.2.32 to 9.3.1, and a new Caddy site was configured for recipes.example.com. Multiple incidents occurred including repeated failures of jarvis-snapshot on the Proxmox host, timeouts on the pve-cluster, and exit-code errors on Unifi and Frigate services.
+A new VM named VM 205 ES was added on es, and the Proxmox VE host was updated from version 9.2.32 to 9.3.1 alongside a kernel upgrade. Multiple recurring incidents occurred, specifically with jarvis-snapshot failing repeatedly on the pve host and various unifi and frigate services experiencing timeouts or exit codes.
 
 **2026-12-06**
 
@@ -54,7 +54,3 @@ A new VM named VM 205 ES was added on es, the Proxmox VE host was updated from 9
 - Proxmox VE on pve updated: 9.2.32 → 9.3.1
 - Incident: jarvis-snapshot failed on pve (exit-code)
 - Incident: pve-cluster failed on pve2 (timeout)
-
-**2026-11-29**
-
-- Incident: jarvis-snapshot failed on pve (exit-code)
