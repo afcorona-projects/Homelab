@@ -2,9 +2,14 @@
 
 What changed in the lab, newest first, found by comparing each night's snapshot with the one before.
 
+## 2026-12-09
+
+- Kernel on pve: Linux 7.0.14-31-pve → Linux 7.0.14-32-pve
+- Incident: pve-cluster failed on pve (timeout), and 5 other services
+
 ## 2026-12-06
 
-- New VM: VM 205 ES at es
+- New VM: VM 205 ES at lan-host-2
 - Incident: frigate failed on frigate (timeout), and 2 other services
 - Incident: bd6890ba914464281443b114c638d97ba040751c5d0b168cdcdec79ae36da3bf-2e5a47a102a00323 failed on unifi-os-server (exit-code)
 
@@ -15,7 +20,7 @@ What changed in the lab, newest first, found by comparing each night's snapshot 
 
 ## 2026-12-04
 
-- New Caddy site: recipes.example.com → lan-host-2:9000
+- New Caddy site: recipes.example.com → lan-host-3:9000
 - Backup job backup-3b30127f-7238 changed (now 2:00 to pbs)
 - Incident: jarvis-snapshot failed on pve (exit-code)
 
@@ -154,7 +159,7 @@ What changed in the lab, newest first, found by comparing each night's snapshot 
 
 ## 2026-11-10
 
-- New Caddy site: abs.example.com → lan-host-3:13378
+- New Caddy site: abs.example.com → lan-host-4:13378
 
 ## 2026-11-09
 

@@ -1,0 +1,1 @@
+--8<-- "incidents/2026-12-08-1356-pve-cluster-failed.md"

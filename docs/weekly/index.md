@@ -6,13 +6,13 @@ Every Sunday at 5:15 AM Jarvis writes up the lab's week: backups, disks, storage
 
 Since Sun Dec 6, 5:15 AM:
 
-- Backups: all 2 runs clean; 21 guests with no backup in 8 days
+- Backups: all 3 runs clean; 21 guests with no backup in 8 days
 - Disks: no problems
-- Storage: Safety (TrueNAS) 74% (+106.9 GB this week), full in about 4 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 50% (+22.7 GB this week); protected (TrueNAS) 32%; rpool (Proxmox host) 46% (+4.7 GB this week); tank (TrueNAS) 91% (−198.8 GB this week); tank2 (TrueNAS) 58% (+273.9 GB this week), full in about 15 weeks at this rate; vm1 (Proxmox host) 24% (+75.6 GB this week); vm2 (Proxmox host) 31% (−60.9 GB this week); vm3 (Proxmox host) 4% (−6.2 GB this week)
-- Library: 12 new movies (11 in 4K), 10 new episodes of 6 shows, 151 of 785 movies still without Latin American Spanish
-- Docker images: 10 of 25 containers with a newer image waiting (hassio_observer, patchmon-database-1, patchmon-guacd-1, patchmon-redis-1, hassio_supervisor, …)
-- Changes: none
-- Incidents: none
+- Storage: Safety (TrueNAS) 75% (+107.3 GB this week), full in about 4 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 51% (+5.5 GB this week); protected (TrueNAS) 32%; rpool (Proxmox host) 47% (+5.8 GB this week); tank (TrueNAS) 91% (−165.5 GB this week); tank2 (TrueNAS) 58% (+394.4 GB this week), full in about 16 weeks at this rate; vm1 (Proxmox host) 24% (+75.7 GB this week); vm2 (Proxmox host) 31% (−66.7 GB this week); vm3 (Proxmox host) 4%
+- Library: 15 new movies (14 in 4K), 10 new episodes of 6 shows, 152 of 788 movies still without Latin American Spanish
+- Docker images: 10 of 25 containers with a newer image waiting (hassio_observer, patchmon-database-1, patchmon-guacd-1, patchmon-redis-1, hassio_supervisor, …); you updated 1 this week
+- Changes: 1 in the lab
+- Incidents: 1 (pve-cluster failed on pve (timeout), and 5 other services)
 
 ## Past weeks
 
