@@ -29,4 +29,4 @@
 | [VM 204](vm-204.md) | Amp-T1 | running | amp-t1 | 12 | 24 GB |  |
 | [VM 205](vm-205.md) | ES | stopped | es | 8 | 16 GB |  |
 | [VM 207](vm-207.md) | gtafivem | stopped | gtafivem | 4 | 12 GB |  |
-| [VM 208](vm-208.md) | MW3 | stopped | mw3 | 4 | 6 GB |  |
+| [VM 208](vm-208.md) | MW3 | running | mw3 | 4 | 6 GB |  |

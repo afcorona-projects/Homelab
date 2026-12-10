@@ -4,20 +4,20 @@
 
     These pages document a home lab and are written every night by Jarvis, a self-hosted assistant that reads Proxmox, TrueNAS, Uptime Kuma, Caddy and Loki. This copy is published from the private one: LAN addresses are swapped for machine names, the home domain is example.com, and private notes stay at home.
 
-Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 09, 2026 5:15 AM**.
+Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 10, 2026 5:15 AM**.
 
 ## Right now
 
-- **21** of 28 containers and VMs running
+- **22** of 28 containers and VMs running
 - **28** of 28 Uptime Kuma monitors up
-- Proxmox host **pve**: Proxmox VE 9.3.1, up 15h 13m, RAM 35.4 GB of 91.7 GB
-- TrueNAS pools: Safety 75%, protected 32%, tank 91%, tank2 58%
+- Proxmox host **pve**: Proxmox VE 9.3.1, up 1d 15h, RAM 42.9 GB of 91.7 GB
+- TrueNAS pools: Safety 76%, protected 32%, tank 91%, tank2 58%
 
 Nothing needs a look.
 
 ## This week in the lab
 
-The Proxmox host saw kernel updates on the 5th and 9th, while a new ES VM was added on the 6th. Multiple services including Frigate, Unifi, and jarvis-snapshot experienced repeated failures, and the Uptime Kuma monitor for llama-ai was removed.
+The last week saw the addition of a new VM and a new Caddy site, alongside several kernel updates on the Proxmox host. Multiple timeout and exit-code incidents affected services including Proxmox, Frigate, and Unifi, indicating recurring stability issues.
 
 **2026-12-09**
 
@@ -43,9 +43,4 @@ The Proxmox host saw kernel updates on the 5th and 9th, while a new ES VM was ad
 
 **2026-12-03**
 
-- Incident: jarvis-snapshot failed on pve (exit-code)
-
-**2026-12-02**
-
-- Uptime Kuma monitor removed: llama-ai
 - Incident: jarvis-snapshot failed on pve (exit-code)
