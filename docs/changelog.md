@@ -2,6 +2,11 @@
 
 What changed in the lab, newest first, found by comparing each night's snapshot with the one before.
 
+## 2026-12-11
+
+- Incident: komga failed on komga (exit-code)
+- Incident: scrypted failed on scrypted (exit-code)
+
 ## 2026-12-09
 
 - Kernel on pve: Linux 7.0.14-31-pve → Linux 7.0.14-32-pve

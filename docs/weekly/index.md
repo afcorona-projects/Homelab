@@ -6,13 +6,13 @@ Every Sunday at 5:15 AM Jarvis writes up the lab's week: backups, disks, storage
 
 Since Sun Dec 6, 5:15 AM:
 
-- Backups: all 4 runs clean; 21 guests with no backup in 8 days
+- Backups: all 5 runs clean; 21 guests with no backup in 8 days
 - Disks: no problems
-- Storage: Safety (TrueNAS) 76% (+108.6 GB this week), full in about 4 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 53% (+22 GB this week); protected (TrueNAS) 32%; rpool (Proxmox host) 47% (+5.8 GB this week); tank (TrueNAS) 91% (−165.5 GB this week); tank2 (TrueNAS) 58% (+436.9 GB this week), full in about 16 weeks at this rate; vm1 (Proxmox host) 24% (+75.5 GB this week); vm2 (Proxmox host) 31% (−29.9 GB this week); vm3 (Proxmox host) 4%
-- Library: 20 new movies (14 in 4K), 35 new episodes of 7 shows, 152 of 793 movies still without Latin American Spanish
-- Docker images: 11 of 25 containers with a newer image waiting (hassio_observer, patchmon-database-1, patchmon-guacd-1, patchmon-redis-1, hassio_supervisor, …); you updated 1 this week
+- Storage: Safety (TrueNAS) 77% (+97 GB this week), full in about 3 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 50% (+10.9 GB this week); protected (TrueNAS) 32%; rpool (Proxmox host) 47% (+5.8 GB this week); tank (TrueNAS) 91% (−165.5 GB this week); tank2 (TrueNAS) 59% (+553.9 GB this week), full in about 15 weeks at this rate; vm1 (Proxmox host) 25% (+77.3 GB this week); vm2 (Proxmox host) 31% (−30.6 GB this week); vm3 (Proxmox host) 4%
+- Library: 20 new movies (14 in 4K), 114 new episodes of 9 shows, 152 of 793 movies still without Latin American Spanish
+- Docker images: 11 of 26 containers with a newer image waiting (hassio_observer, patchmon-database-1, patchmon-guacd-1, patchmon-redis-1, gluetun, …); you updated 2 this week
 - Changes: 1 in the lab
-- Incidents: 1 (pve-cluster failed on pve (timeout), and 5 other services)
+- Incidents: 3 (scrypted failed on scrypted (exit-code); komga failed on komga (exit-code); pve-cluster failed on pve (timeout), and 5 other services)
 
 ## Past weeks
 
