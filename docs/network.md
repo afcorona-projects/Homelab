@@ -1,6 +1,6 @@
 # Network and routes
 
-Caddy (CT 101) sites, from the copy of its Caddyfile taken Dec 11, 2026 5:10 AM.
+Caddy (CT 101) sites, from the copy of its Caddyfile taken Dec 12, 2026 5:10 AM.
 
 ```mermaid
 flowchart LR
@@ -10,7 +10,7 @@ flowchart LR
   nrom_example_com["rom.example.com"] --> caddy
   caddy --> nromm["CT 116 romm<br/>romm"]
   nabs_example_com["abs.example.com"] --> caddy
-  caddy --> nlan_host_4_13378["lan-host-4:13378"]
+  caddy --> nlan_host_3_13378["lan-host-3:13378"]
   nha_example_com["ha.example.com"] --> caddy
   caddy --> nha_80["VM 203 ha<br/>ha:80"]
   nfrigate_example_com["frigate.example.com"] --> caddy
@@ -18,24 +18,24 @@ flowchart LR
   njarvis_example_com["jarvis.example.com"] --> caddy
   caddy --> nopenwebui_8080["CT 130 openwebui<br/>openwebui:8080"]
   nprr_example_com["prr.example.com"] --> caddy
-  caddy --> nlan_host_5_5055["lan-host-5:5055"]
+  caddy --> nlan_host_4_5055["lan-host-4:5055"]
   ndocs_example_com["docs.example.com"] --> caddy
   caddy --> nforgejo_80["CT 135 forgejo<br/>forgejo:80"]
   nrecipes_example_com["recipes.example.com"] --> caddy
-  caddy --> nlan_host_3_9000["lan-host-3:9000"]
+  caddy --> nlan_host_5_9000["lan-host-5:9000"]
 ```
 
 | Name | Goes to | Machine | Notes |
 |---|---|---|---|
 | jf.example.com | jellyfin:8096 | [CT 109 jellyfin](guests/ct-109.md) |  |
 | rom.example.com | romm | [CT 116 romm](guests/ct-116.md) |  |
-| abs.example.com | lan-host-4:13378 |  |  |
+| abs.example.com | lan-host-3:13378 |  |  |
 | ha.example.com | ha:80 | [VM 203 ha](guests/vm-203.md) | home only, DNS challenge |
 | frigate.example.com | frigate:8971 | [CT 119 frigate](guests/ct-119.md) | home only, DNS challenge |
 | jarvis.example.com | openwebui:8080 | [CT 130 openwebui](guests/ct-130.md) | home only, DNS challenge |
-| prr.example.com | lan-host-5:5055 |  |  |
+| prr.example.com | lan-host-4:5055 |  |  |
 | docs.example.com | forgejo:80 | [CT 135 forgejo](guests/ct-135.md) | home only, DNS challenge |
-| recipes.example.com | lan-host-3:9000 |  |  |
+| recipes.example.com | lan-host-5:9000 |  |  |
 
 ## DNS overrides (Unbound on OPNsense)
 
@@ -65,7 +65,7 @@ flowchart LR
 | openwebui | http://openwebui:8080/health | up | [CT 130 openwebui](guests/ct-130.md) |
 | openwebui-https | https://jarvis.example.com | up |  |
 | plex | http://plex:32400/identity | up | [CT 108 plex](guests/ct-108.md) |
-| Plexseerr | http://lan-host-5:5055 | up |  |
+| Plexseerr | http://lan-host-4:5055 | up |  |
 | prowlarr | http://arr:9696 | up | [VM 200 arr](guests/vm-200.md) |
 | qbittorrent | http://arr:8080 | up | [VM 200 arr](guests/vm-200.md) |
 | radarr | http://arr:7878 | up | [VM 200 arr](guests/vm-200.md) |
