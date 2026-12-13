@@ -4,20 +4,24 @@
 
     These pages document a home lab and are written every night by Jarvis, a self-hosted assistant that reads Proxmox, TrueNAS, Uptime Kuma, Caddy and Loki. This copy is published from the private one: LAN addresses are swapped for machine names, the home domain is example.com, and private notes stay at home.
 
-Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 12, 2026 5:15 AM**.
+Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 13, 2026 5:15 AM**.
 
 ## Right now
 
 - **22** of 28 containers and VMs running
 - **28** of 28 Uptime Kuma monitors up
-- Proxmox host **pve**: Proxmox VE 9.3.1, up 3d 15h, RAM 51.1 GB of 91.7 GB
-- TrueNAS pools: Safety 78%, protected 32%, tank 91%, tank2 60%
+- Proxmox host **pve**: Proxmox VE 9.3.1, up 4d 15h, RAM 52.0 GB of 91.7 GB
+- TrueNAS pools: Safety 79%, protected 32%, tank 91%, tank2 61%
 
 Nothing needs a look.
 
 ## This week in the lab
 
-A new virtual machine named VM 205 ES was added to the cluster on December 6th, while the Proxmox host kernel was updated twice between December 5th and 9th. Multiple incidents occurred across various services including Komga, Scrypted, Frigate, and the Unifi OS server, with some failures resulting in timeouts and others in exit codes.
+Multiple services including komga, scrypted, frigate, and the Proxmox cluster experienced failures with exit codes or timeouts throughout the week. A new VM named VM 205 ES was added to the infrastructure on December 6th, while the Proxmox host kernel was updated to version 7.0.14-32-pve on December 9th.
+
+**2026-12-13**
+
+- Incident: 5fa804261e600984555e727efe24933d0e4c987557cc9a54829c992b77f4d3a2-61a61193a2bf4202 failed on unifi-os-server (exit-code), and 1 other service
 
 **2026-12-11**
 
@@ -34,8 +38,3 @@ A new virtual machine named VM 205 ES was added to the cluster on December 6th, 
 - New VM: VM 205 ES at lan-host-2
 - Incident: frigate failed on frigate (timeout), and 2 other services
 - Incident: bd6890ba914464281443b114c638d97ba040751c5d0b168cdcdec79ae36da3bf-2e5a47a102a00323 failed on unifi-os-server (exit-code)
-
-**2026-12-05**
-
-- Kernel on pve: Linux 7.0.14-30-pve → Linux 7.0.14-31-pve
-- Incident: bd6890ba914464281443b114c638d97ba040751c5d0b168cdcdec79ae36da3bf-17b1cce9deea6bab failed on unifi-os-server (exit-code)

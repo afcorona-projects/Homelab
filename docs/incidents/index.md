@@ -4,6 +4,7 @@ OOM kills and failed services Jarvis found in Loki, newest first. Each one is wr
 
 | When | What | Where |
 |---|---|---|
+| Dec 13, 2026 12:55 AM | [5fa804261e600984555e727efe24933d0e4c987557cc9a54829c992b77f4d3a2-61a61193a2bf4202 failed on unifi-os-server (exit-code), and 1 other service](2026-12-13-0055-5fa804261e600984555e727efe24933d0e4c9875.md) | unifi-os-server |
 | Dec 11, 2026 4:31 AM | [scrypted failed on scrypted (exit-code)](2026-12-11-0431-scrypted-failed.md) | scrypted |
 | Dec 11, 2026 12:49 AM | [komga failed on komga (exit-code)](2026-12-11-0049-komga-failed.md) | komga |
 | Dec 08, 2026 1:56 PM | [pve-cluster failed on pve (timeout), and 5 other services](2026-12-08-1356-pve-cluster-failed.md) | frigate, komga, pve, pve2, unifi-os-server |
