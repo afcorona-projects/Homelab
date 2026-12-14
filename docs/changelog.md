@@ -2,6 +2,10 @@
 
 What changed in the lab, newest first, found by comparing each night's snapshot with the one before.
 
+## 2026-12-14
+
+- Incident: komga failed on komga (exit-code), and 1 other service
+
 ## 2026-12-13
 
 - Incident: 5fa804261e600984555e727efe24933d0e4c987557cc9a54829c992b77f4d3a2-61a61193a2bf4202 failed on unifi-os-server (exit-code), and 1 other service
@@ -18,7 +22,7 @@ What changed in the lab, newest first, found by comparing each night's snapshot 
 
 ## 2026-12-06
 
-- New VM: VM 205 ES at lan-host-2
+- New VM: VM 205 ES at lan-host-11
 - Incident: frigate failed on frigate (timeout), and 2 other services
 - Incident: bd6890ba914464281443b114c638d97ba040751c5d0b168cdcdec79ae36da3bf-2e5a47a102a00323 failed on unifi-os-server (exit-code)
 
@@ -29,7 +33,7 @@ What changed in the lab, newest first, found by comparing each night's snapshot 
 
 ## 2026-12-04
 
-- New Caddy site: recipes.example.com → lan-host-5:9000
+- New Caddy site: recipes.example.com → lan-host-4:9000
 - Backup job backup-3b30127f-7238 changed (now 2:00 to pbs)
 - Incident: jarvis-snapshot failed on pve (exit-code)
 
@@ -168,7 +172,7 @@ What changed in the lab, newest first, found by comparing each night's snapshot 
 
 ## 2026-11-10
 
-- New Caddy site: abs.example.com → lan-host-3:13378
+- New Caddy site: abs.example.com → lan-host-2:13378
 
 ## 2026-11-09
 

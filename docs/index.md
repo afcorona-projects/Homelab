@@ -4,20 +4,30 @@
 
     These pages document a home lab and are written every night by Jarvis, a self-hosted assistant that reads Proxmox, TrueNAS, Uptime Kuma, Caddy and Loki. This copy is published from the private one: LAN addresses are swapped for machine names, the home domain is example.com, and private notes stay at home.
 
-Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 13, 2026 5:15 AM**.
+Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 14, 2026 5:15 AM**.
 
 ## Right now
 
 - **22** of 28 containers and VMs running
-- **28** of 28 Uptime Kuma monitors up
-- Proxmox host **pve**: Proxmox VE 9.3.1, up 4d 15h, RAM 52.0 GB of 91.7 GB
-- TrueNAS pools: Safety 79%, protected 32%, tank 91%, tank2 61%
+- **23** of 28 Uptime Kuma monitors up
+- Proxmox host **pve**: Proxmox VE 9.3.1, up 5d 15h, RAM 49.0 GB of 91.7 GB
+- TrueNAS pools: Safety 80%, protected 32%, tank 90%, tank2 60%
 
-Nothing needs a look.
+!!! warning "Needs a look"
+
+    - Uptime Kuma: bazarr is down
+    - Uptime Kuma: qbittorrent is down
+    - Uptime Kuma: radarr is down
+    - Uptime Kuma: sabnzbd is down
+    - Uptime Kuma: sonarr is down
 
 ## This week in the lab
 
-Multiple services including komga, scrypted, frigate, and the Proxmox cluster experienced failures with exit codes or timeouts throughout the week. A new VM named VM 205 ES was added to the infrastructure on December 6th, while the Proxmox host kernel was updated to version 7.0.14-32-pve on December 9th.
+Over the last week, multiple services including komga, scrypted, unifi-os-server, and the pve-cluster experienced failures or timeouts, with the pve-cluster incident involving five other services. The Proxmox VE kernel was updated from version 7.0.14-31-pve to 7.0.14-32-pve on December 9th. These repeated exit-code errors and the cluster timeout suggest potential instability requiring investigation.
+
+**2026-12-14**
+
+- Incident: komga failed on komga (exit-code), and 1 other service
 
 **2026-12-13**
 
@@ -32,9 +42,3 @@ Multiple services including komga, scrypted, frigate, and the Proxmox cluster ex
 
 - Kernel on pve: Linux 7.0.14-31-pve → Linux 7.0.14-32-pve
 - Incident: pve-cluster failed on pve (timeout), and 5 other services
-
-**2026-12-06**
-
-- New VM: VM 205 ES at lan-host-2
-- Incident: frigate failed on frigate (timeout), and 2 other services
-- Incident: bd6890ba914464281443b114c638d97ba040751c5d0b168cdcdec79ae36da3bf-2e5a47a102a00323 failed on unifi-os-server (exit-code)
