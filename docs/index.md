@@ -4,22 +4,16 @@
 
     These pages document a home lab and are written every night by Jarvis, a self-hosted assistant that reads Proxmox, TrueNAS, Uptime Kuma, Caddy and Loki. This copy is published from the private one: LAN addresses are swapped for machine names, the home domain is example.com, and private notes stay at home.
 
-Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 14, 2026 5:15 AM**.
+Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 15, 2026 5:15 AM**.
 
 ## Right now
 
 - **22** of 28 containers and VMs running
-- **23** of 28 Uptime Kuma monitors up
-- Proxmox host **pve**: Proxmox VE 9.3.1, up 5d 15h, RAM 49.0 GB of 91.7 GB
-- TrueNAS pools: Safety 80%, protected 32%, tank 90%, tank2 60%
+- **28** of 28 Uptime Kuma monitors up
+- Proxmox host **pve**: Proxmox VE 9.3.1, up 6d 15h, RAM 43.5 GB of 91.7 GB
+- TrueNAS pools: Safety 81%, protected 32%, tank 90%, tank2 63%
 
-!!! warning "Needs a look"
-
-    - Uptime Kuma: bazarr is down
-    - Uptime Kuma: qbittorrent is down
-    - Uptime Kuma: radarr is down
-    - Uptime Kuma: sabnzbd is down
-    - Uptime Kuma: sonarr is down
+Nothing needs a look.
 
 ## This week in the lab
 
