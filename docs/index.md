@@ -4,20 +4,26 @@
 
     These pages document a home lab and are written every night by Jarvis, a self-hosted assistant that reads Proxmox, TrueNAS, Uptime Kuma, Caddy and Loki. This copy is published from the private one: LAN addresses are swapped for machine names, the home domain is example.com, and private notes stay at home.
 
-Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 15, 2026 5:15 AM**.
+Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 16, 2026 5:15 AM**.
 
 ## Right now
 
-- **22** of 28 containers and VMs running
+- **23** of 29 containers and VMs running
 - **28** of 28 Uptime Kuma monitors up
-- Proxmox host **pve**: Proxmox VE 9.3.1, up 6d 15h, RAM 43.5 GB of 91.7 GB
-- TrueNAS pools: Safety 81%, protected 32%, tank 90%, tank2 63%
+- Proxmox host **pve**: Proxmox VE 9.3.1, up 7d 15h, RAM 42.7 GB of 91.7 GB
+- TrueNAS pools: Safety 82%, protected 32%, tank 90%, tank2 63%
 
 Nothing needs a look.
 
 ## This week in the lab
 
-Over the last week, multiple services including komga, scrypted, unifi-os-server, and the pve-cluster experienced failures or timeouts, with the pve-cluster incident involving five other services. The Proxmox VE kernel was updated from version 7.0.14-31-pve to 7.0.14-32-pve on December 9th. These repeated exit-code errors and the cluster timeout suggest potential instability requiring investigation.
+A new container, CT 140 unreal-dev, was added on 2026-12-16. Multiple services including forgejo, frigate, komga, and pve-cluster experienced failures due to exit codes or timeouts across several dates. The Proxmox Virtual Environment kernel was updated from version 7.0.14-31-pve to 7.0.14-32-pve on 2026-12-09.
+
+**2026-12-16**
+
+- New container: CT 140 unreal-dev at unreal-dev
+- Incident: forgejo failed on forgejo (exit-code)
+- Incident: frigate failed on frigate (timeout)
 
 **2026-12-14**
 

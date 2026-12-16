@@ -2,6 +2,12 @@
 
 What changed in the lab, newest first, found by comparing each night's snapshot with the one before.
 
+## 2026-12-16
+
+- New container: CT 140 unreal-dev at unreal-dev
+- Incident: forgejo failed on forgejo (exit-code)
+- Incident: frigate failed on frigate (timeout)
+
 ## 2026-12-14
 
 - Incident: komga failed on komga (exit-code), and 1 other service

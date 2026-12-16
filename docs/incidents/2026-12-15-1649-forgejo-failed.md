@@ -1,0 +1,1 @@
+--8<-- "incidents/2026-12-15-1649-forgejo-failed.md"

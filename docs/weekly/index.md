@@ -6,13 +6,13 @@ Every Sunday at 5:15 AM Jarvis writes up the lab's week: backups, disks, storage
 
 Since Sun Dec 13, 5:15 AM:
 
-- Backups: all 2 runs clean; 21 guests with no backup in 8 days
+- Backups: all 3 runs clean; 21 guests with no backup in 8 days
 - Disks: no problems
-- Storage: Safety (TrueNAS) 81% (+63.8 GB this week), full in about 3 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 54% (+18.4 GB this week), full in about 11 weeks at this rate; protected (TrueNAS) 32%; rpool (Proxmox host) 47% (+1.2 GB this week); tank (TrueNAS) 90% (−74.4 GB this week); tank2 (TrueNAS) 63% (+789 GB this week), full in about 11 weeks at this rate; vm1 (Proxmox host) 25% (+3.4 GB this week); vm2 (Proxmox host) 37% (+59.4 GB this week); vm3 (Proxmox host) 4% (+1.4 GB this week)
-- Library: 5 new movies (3 in 4K), 49 new episodes of 3 shows, 168 of 822 movies still without Latin American Spanish
+- Storage: Safety (TrueNAS) 82% (+62.2 GB this week), full in about 3 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 57% (+27.6 GB this week), full in about 4 weeks at this rate; protected (TrueNAS) 32%; rpool (Proxmox host) 47%; tank (TrueNAS) 90% (−75.3 GB this week); tank2 (TrueNAS) 63% (+847.5 GB this week), full in about 11 weeks at this rate; vm1 (Proxmox host) 25% (+5.6 GB this week); vm2 (Proxmox host) 37% (+59.2 GB this week); vm3 (Proxmox host) 4%
+- Library: 6 new movies (4 in 4K), 62 new episodes of 3 shows, 1 got Latin American Spanish, 167 of 823 movies still without Latin American Spanish
 - Docker images: 7 of 25 containers with a newer image waiting (hassio_observer, patchmon-database-1, patchmon-guacd-1, patchmon-redis-1, handbrake, …); you updated 7 this week
-- Changes: none
-- Incidents: 1 (komga failed on komga (exit-code), and 1 other service)
+- Changes: 1 in the lab
+- Incidents: 3 (frigate failed on frigate (timeout); forgejo failed on forgejo (exit-code); komga failed on komga (exit-code), and 1 other service)
 
 ## Past weeks
 
