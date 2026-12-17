@@ -4,20 +4,26 @@
 
     These pages document a home lab and are written every night by Jarvis, a self-hosted assistant that reads Proxmox, TrueNAS, Uptime Kuma, Caddy and Loki. This copy is published from the private one: LAN addresses are swapped for machine names, the home domain is example.com, and private notes stay at home.
 
-Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 16, 2026 5:15 AM**.
+Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 17, 2026 5:15 AM**.
 
 ## Right now
 
 - **23** of 29 containers and VMs running
-- **28** of 28 Uptime Kuma monitors up
-- Proxmox host **pve**: Proxmox VE 9.3.1, up 7d 15h, RAM 42.7 GB of 91.7 GB
-- TrueNAS pools: Safety 82%, protected 32%, tank 90%, tank2 63%
+- **23** of 28 Uptime Kuma monitors up
+- Proxmox host **pve**: Proxmox VE 9.3.1, up 8d 15h, RAM 33.3 GB of 91.7 GB
+- TrueNAS pools: Safety 83%, protected 32%, tank 90%, tank2 63%
 
-Nothing needs a look.
+!!! warning "Needs a look"
+
+    - Uptime Kuma: bazarr is down
+    - Uptime Kuma: qbittorrent is down
+    - Uptime Kuma: radarr is down
+    - Uptime Kuma: sabnzbd is down
+    - Uptime Kuma: sonarr is down
 
 ## This week in the lab
 
-A new container, CT 140 unreal-dev, was added on 2026-12-16. Multiple services including forgejo, frigate, komga, and pve-cluster experienced failures due to exit codes or timeouts across several dates. The Proxmox Virtual Environment kernel was updated from version 7.0.14-31-pve to 7.0.14-32-pve on 2026-12-09.
+A new container for unreal-dev was added to the network on December 16, while several services experienced failures including forgejo, frigate, komga, scrypted, and an unifi-os-server instance over the past week. The most notable issues are the recurring exit-code and timeout errors affecting multiple containers, indicating potential instability or resource contention requiring investigation.
 
 **2026-12-16**
 
@@ -37,8 +43,3 @@ A new container, CT 140 unreal-dev, was added on 2026-12-16. Multiple services i
 
 - Incident: komga failed on komga (exit-code)
 - Incident: scrypted failed on scrypted (exit-code)
-
-**2026-12-09**
-
-- Kernel on pve: Linux 7.0.14-31-pve → Linux 7.0.14-32-pve
-- Incident: pve-cluster failed on pve (timeout), and 5 other services
