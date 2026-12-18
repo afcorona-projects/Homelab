@@ -6,13 +6,13 @@ Every Sunday at 5:15 AM Jarvis writes up the lab's week: backups, disks, storage
 
 Since Sun Dec 13, 5:15 AM:
 
-- Backups: all 4 runs clean; 21 guests with no backup in 8 days
+- Backups: all 5 runs clean; 21 guests with no backup in 8 days
 - Disks: no problems
-- Storage: Safety (TrueNAS) 83% (+65 GB this week), full in about 2 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 57% (+17.9 GB this week), full in about 7 weeks at this rate; protected (TrueNAS) 32%; rpool (Proxmox host) 47%; tank (TrueNAS) 90% (−74.4 GB this week); tank2 (TrueNAS) 63% (+805 GB this week), full in about 11 weeks at this rate; vm1 (Proxmox host) 25% (+4.4 GB this week); vm2 (Proxmox host) 37% (+59.1 GB this week); vm3 (Proxmox host) 4%
+- Storage: Safety (TrueNAS) 84% (+64.9 GB this week), full in about 2 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 57% (+31 GB this week), full in about 8 weeks at this rate; protected (TrueNAS) 32%; rpool (Proxmox host) 47%; tank (TrueNAS) 90% (−74.1 GB this week); tank2 (TrueNAS) 63% (+672.2 GB this week), full in about 12 weeks at this rate; vm1 (Proxmox host) 29% (+35.3 GB this week); vm2 (Proxmox host) 37% (+59.3 GB this week); vm3 (Proxmox host) 7% (+22 GB this week)
 - Library: 6 new movies (4 in 4K), 62 new episodes of 3 shows, 1 got Latin American Spanish, 167 of 823 movies still without Latin American Spanish
-- Docker images: 9 of 25 containers with a newer image waiting (hassio_observer, patchmon-database-1, patchmon-guacd-1, patchmon-redis-1, handbrake, …); you updated 7 this week
-- Changes: 1 in the lab
-- Incidents: 3 (frigate failed on frigate (timeout); forgejo failed on forgejo (exit-code); komga failed on komga (exit-code), and 1 other service)
+- Docker images: 7 of 25 containers with a newer image waiting (hassio_observer, patchmon-database-1, patchmon-guacd-1, patchmon-redis-1, handbrake, …); you updated 10 this week
+- Changes: 5 in the lab
+- Incidents: 4 (jarvis-discord failed on discord (exit-code); frigate failed on frigate (timeout); forgejo failed on forgejo (exit-code))
 
 ## Past weeks
 

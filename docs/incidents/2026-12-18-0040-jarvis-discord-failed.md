@@ -1,0 +1,1 @@
+--8<-- "incidents/2026-12-18-0040-jarvis-discord-failed.md"

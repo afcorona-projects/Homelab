@@ -4,26 +4,28 @@
 
     These pages document a home lab and are written every night by Jarvis, a self-hosted assistant that reads Proxmox, TrueNAS, Uptime Kuma, Caddy and Loki. This copy is published from the private one: LAN addresses are swapped for machine names, the home domain is example.com, and private notes stay at home.
 
-Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 17, 2026 5:15 AM**.
+Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 18, 2026 5:15 AM**.
 
 ## Right now
 
-- **23** of 29 containers and VMs running
-- **23** of 28 Uptime Kuma monitors up
-- Proxmox host **pve**: Proxmox VE 9.3.1, up 8d 15h, RAM 33.3 GB of 91.7 GB
-- TrueNAS pools: Safety 83%, protected 32%, tank 90%, tank2 63%
+- **24** of 29 containers and VMs running
+- **28** of 28 Uptime Kuma monitors up
+- Proxmox host **pve**: Proxmox VE 9.3.1, up 9d 15h, RAM 70.3 GB of 91.7 GB
+- TrueNAS pools: Safety 84%, protected 32%, tank 90%, tank2 63%
 
-!!! warning "Needs a look"
-
-    - Uptime Kuma: bazarr is down
-    - Uptime Kuma: qbittorrent is down
-    - Uptime Kuma: radarr is down
-    - Uptime Kuma: sabnzbd is down
-    - Uptime Kuma: sonarr is down
+Nothing needs a look.
 
 ## This week in the lab
 
-A new container for unreal-dev was added to the network on December 16, while several services experienced failures including forgejo, frigate, komga, scrypted, and an unifi-os-server instance over the past week. The most notable issues are the recurring exit-code and timeout errors affecting multiple containers, indicating potential instability or resource contention requiring investigation.
+This week involved scaling VM 205 ES by doubling its CPU cores and RAM while adding a new 200 GB disk, alongside the deployment of a new Caddy site for chat.example.com and an Unreal Engine development container. Troubleshooting efforts focused on resolving multiple recurring service failures, including incidents with jarvis-discord, forgejo, frigate, komga, scrypted, and a specific unifi-os-server entry that triggered two other services.
+
+**2026-12-18**
+
+- VM 205 ES: CPU 8 → 16 cores
+- VM 205 ES: RAM 16 GB → 32 GB
+- VM 205 ES: new disk scsi1 (200 GB on vm3)
+- New Caddy site: chat.example.com → lan-host-2:8080
+- Incident: jarvis-discord failed on discord (exit-code)
 
 **2026-12-16**
 

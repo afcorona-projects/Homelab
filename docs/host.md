@@ -6,9 +6,9 @@
 |---|---|
 | Proxmox VE | 9.3.1 |
 | Kernel | Linux 7.0.14-32-pve |
-| CPU | AMD Ryzen 9 9950X 16-Core Processor, 32 threads, 1% in use |
-| RAM | 33.3 GB used of 91.7 GB |
-| Uptime | 8d 15h |
+| CPU | AMD Ryzen 9 9950X 16-Core Processor, 32 threads, 6% in use |
+| RAM | 70.3 GB used of 91.7 GB |
+| Uptime | 9d 15h |
 
 ### ZFS pools
 
@@ -17,21 +17,21 @@
 | bad1 | 464 GB | 0% | ONLINE |
 | bad2 | 464 GB | 57% | ONLINE |
 | rpool | 460 GB | 47% | ONLINE |
-| vm1 | 928 GB | 25% | ONLINE |
+| vm1 | 928 GB | 29% | ONLINE |
 | vm2 | 928 GB | 37% | ONLINE |
-| vm3 | 928 GB | 4% | ONLINE |
+| vm3 | 928 GB | 7% | ONLINE |
 
 ## Proxmox storage
 
 | Storage | Type | Holds | Size | Used |
 |---|---|---|---|---|
-| bad1 | zfspool | images, rootdir | 449.6 GB | 0% |
-| bad2 | zfspool | rootdir, images | 449.6 GB | 58% |
-| local | dir | iso, vztmpl, images | 425.3 GB | 46% |
-| pbs | pbs | backup | 899.1 GB | 83% |
-| vm1 | zfspool | rootdir, images | 899.4 GB | 44% |
-| vm2 | zfspool | images, rootdir | 899.3 GB | 54% |
-| vm3 | zfspool | images, rootdir | 899.3 GB | 27% |
+| bad1 | zfspool | rootdir, images | 449.6 GB | 0% |
+| bad2 | zfspool | images, rootdir | 449.6 GB | 58% |
+| local | dir | vztmpl, iso, images | 425.3 GB | 46% |
+| pbs | pbs | backup | 899.1 GB | 84% |
+| vm1 | zfspool | images, rootdir | 899.4 GB | 44% |
+| vm2 | zfspool | rootdir, images | 899.3 GB | 54% |
+| vm3 | zfspool | rootdir, images | 899.3 GB | 49% |
 
 ## Backup jobs
 
