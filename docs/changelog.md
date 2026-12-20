@@ -2,12 +2,20 @@
 
 What changed in the lab, newest first, found by comparing each night's snapshot with the one before.
 
+## 2026-12-20
+
+- Incident: jarvis-discord failed on discord (exit-code), and 1 other service
+
+## 2026-12-19
+
+- New Caddy site: nv.example.com → lan-host-2:4533
+
 ## 2026-12-18
 
 - VM 205 ES: CPU 8 → 16 cores
 - VM 205 ES: RAM 16 GB → 32 GB
 - VM 205 ES: new disk scsi1 (200 GB on vm3)
-- New Caddy site: chat.example.com → lan-host-2:8080
+- New Caddy site: chat.example.com → lan-host-3:8080
 - Incident: jarvis-discord failed on discord (exit-code)
 
 ## 2026-12-16
@@ -47,7 +55,7 @@ What changed in the lab, newest first, found by comparing each night's snapshot 
 
 ## 2026-12-04
 
-- New Caddy site: recipes.example.com → lan-host-5:9000
+- New Caddy site: recipes.example.com → lan-host-6:9000
 - Backup job backup-3b30127f-7238 changed (now 2:00 to pbs)
 - Incident: jarvis-snapshot failed on pve (exit-code)
 
@@ -186,7 +194,7 @@ What changed in the lab, newest first, found by comparing each night's snapshot 
 
 ## 2026-11-10
 
-- New Caddy site: abs.example.com → lan-host-3:13378
+- New Caddy site: abs.example.com → lan-host-4:13378
 
 ## 2026-11-09
 

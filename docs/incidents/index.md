@@ -4,6 +4,7 @@ OOM kills and failed services Jarvis found in Loki, newest first. Each one is wr
 
 | When | What | Where |
 |---|---|---|
+| Dec 19, 2026 6:07 AM | [jarvis-discord failed on discord (exit-code), and 1 other service](2026-12-19-0607-jarvis-discord-failed.md) | discord, forgejo |
 | Dec 18, 2026 12:40 AM | [jarvis-discord failed on discord (exit-code)](2026-12-18-0040-jarvis-discord-failed.md) | discord |
 | Dec 16, 2026 4:33 AM | [frigate failed on frigate (timeout)](2026-12-16-0433-frigate-failed.md) | frigate |
 | Dec 15, 2026 4:49 PM | [forgejo failed on forgejo (exit-code)](2026-12-15-1649-forgejo-failed.md) | forgejo |
