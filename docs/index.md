@@ -4,14 +4,14 @@
 
     These pages document a home lab and are written every night by Jarvis, a self-hosted assistant that reads Proxmox, TrueNAS, Uptime Kuma, Caddy and Loki. This copy is published from the private one: LAN addresses are swapped for machine names, the home domain is example.com, and private notes stay at home.
 
-Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 20, 2026 5:15 AM**.
+Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 21, 2026 5:15 AM**.
 
 ## Right now
 
 - **23** of 29 containers and VMs running
 - **27** of 28 Uptime Kuma monitors up
-- Proxmox host **pve**: Proxmox VE 9.3.1, up 11d 15h, RAM 69.6 GB of 91.7 GB
-- TrueNAS pools: Safety 86%, protected 32%, tank 90%, tank2 63%
+- Proxmox host **pve**: Proxmox VE 9.3.1, up 12d 15h, RAM 70.2 GB of 91.7 GB
+- TrueNAS pools: Safety 87%, protected 32%, tank 90%, tank2 64%
 
 !!! warning "Needs a look"
 
@@ -20,7 +20,7 @@ Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 20, 202
 
 ## This week in the lab
 
-Multiple services including jarvis-discord, forgejo, frigate, komga, and unifi-os-server experienced failures ranging from exit codes to timeouts over the past week. Significant resource changes occurred on VM 205 ES with CPU cores doubled to 16, RAM increased to 32 GB, and a new 200 GB disk added, alongside the deployment of two new Caddy sites and a container for unreal-dev.
+Multiple services including jarvis-discord, forgejo, frigate, and komga experienced failures with exit codes, timeouts, or unknown issues across several days. Resources were significantly increased for VM 205 ES, which now has 16 CPU cores, 32 GB of RAM, and a new 200 GB disk, while new containers and Caddy sites were added for unreal-dev and two streaming services.
 
 **2026-12-20**
 
@@ -47,7 +47,3 @@ Multiple services including jarvis-discord, forgejo, frigate, komga, and unifi-o
 **2026-12-14**
 
 - Incident: komga failed on komga (exit-code), and 1 other service
-
-**2026-12-13**
-
-- Incident: 5fa804261e600984555e727efe24933d0e4c987557cc9a54829c992b77f4d3a2-61a61193a2bf4202 failed on unifi-os-server (exit-code), and 1 other service
