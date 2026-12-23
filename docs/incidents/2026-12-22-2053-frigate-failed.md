@@ -1,0 +1,1 @@
+--8<-- "incidents/2026-12-22-2053-frigate-failed.md"

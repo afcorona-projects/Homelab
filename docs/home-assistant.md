@@ -22,11 +22,11 @@ ai_task, air_quality, alarm_control_panel, analytics, api, apple_tv, application
 | zone | 1 |
 | timer | 1 |
 | sun | 1 |
-| todo | 1 |
 | device_tracker | 1 |
 | notify | 1 |
-| tts | 1 |
+| todo | 1 |
 | media_player | 1 |
 | remote | 1 |
+| tts | 1 |
 | weather | 1 |
 | camera | 1 |

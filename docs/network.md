@@ -1,6 +1,6 @@
 # Network and routes
 
-Caddy (CT 101) sites, from the copy of its Caddyfile taken Dec 22, 2026 5:10 AM.
+Caddy (CT 101) sites, from the copy of its Caddyfile taken Dec 23, 2026 5:10 AM.
 
 ```mermaid
 flowchart LR
@@ -54,7 +54,7 @@ flowchart LR
 | Monitor | Address | Status | Machine |
 |---|---|---|---|
 | bazarr | http://arr:6767 | up | [VM 200 arr](guests/vm-200.md) |
-| ErsatzTV | http://ersatztv:8409 | up | [CT 124 ersatztv](guests/ct-124.md) |
+| ErsatzTV | http://ersatztv:8409 | down | [CT 124 ersatztv](guests/ct-124.md) |
 | Frigate | http://frigate:5000 | up | [CT 119 frigate](guests/ct-119.md) |
 | Grafana | http://lan-host-7:3000 | up |  |
 | Home Assistant | http://ha | up | [VM 203 ha](guests/vm-203.md) |

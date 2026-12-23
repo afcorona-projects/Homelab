@@ -2,6 +2,16 @@
 
 What changed in the lab, newest first, found by comparing each night's snapshot with the one before.
 
+## 2026-12-23
+
+- CT 108 plex: CPU 2 → 8 cores
+- CT 108 plex: passed-through devices now none
+- CT 109 jellyfin: passed-through devices now none
+- CT 130 openwebui: passed-through devices now none
+- VM 205 ES: passed-through devices now mapping=gpu2060
+- Incident: 15457b7c4af10ab497fc86672fa844e9ae86898290269b47197bbc125e310fd5-c16d30772ab5eb5 failed on unifi-os-server (exit-code), and 4 other services
+- Incident: frigate failed on frigate (timeout), and 3 other services
+
 ## 2026-12-22
 
 - CT 140 unreal-dev: RAM 4 GB → 8 GB

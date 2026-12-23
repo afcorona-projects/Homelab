@@ -4,6 +4,8 @@ OOM kills and failed services Jarvis found in Loki, newest first. Each one is wr
 
 | When | What | Where |
 |---|---|---|
+| Dec 22, 2026 8:53 PM | [frigate failed on frigate (timeout), and 3 other services](2026-12-22-2053-frigate-failed.md) | frigate, pve, unifi-os-server |
+| Dec 22, 2026 7:46 PM | [15457b7c4af10ab497fc86672fa844e9ae86898290269b47197bbc125e310fd5-c16d30772ab5eb5 failed on unifi-os-server (exit-code), and 4 other services](2026-12-22-1946-15457b7c4af10ab497fc86672fa844e9ae868982.md) | frigate, pve, unifi-os-server |
 | Dec 21, 2026 6:42 PM | [15457b7c4af10ab497fc86672fa844e9ae86898290269b47197bbc125e310fd5-54afc69f65ad6ae1 failed on unifi-os-server (exit-code), and 3 other services](2026-12-21-1842-15457b7c4af10ab497fc86672fa844e9ae868982.md) | frigate, pve, unifi-os-server |
 | Dec 21, 2026 3:48 PM | [15457b7c4af10ab497fc86672fa844e9ae86898290269b47197bbc125e310fd5-54afc69f65ad6ae1 failed on unifi-os-server (exit-code)](2026-12-21-1548-15457b7c4af10ab497fc86672fa844e9ae868982.md) | unifi-os-server |
 | Dec 19, 2026 6:07 AM | [jarvis-discord failed on discord (exit-code), and 1 other service](2026-12-19-0607-jarvis-discord-failed.md) | discord, forgejo |
