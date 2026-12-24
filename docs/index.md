@@ -4,14 +4,14 @@
 
     These pages document a home lab and are written every night by Jarvis, a self-hosted assistant that reads Proxmox, TrueNAS, Uptime Kuma, Caddy and Loki. This copy is published from the private one: LAN addresses are swapped for machine names, the home domain is example.com, and private notes stay at home.
 
-Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 23, 2026 5:15 AM**.
+Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 24, 2026 5:15 AM**.
 
 ## Right now
 
-- **21** of 29 containers and VMs running
+- **23** of 29 containers and VMs running
 - **27** of 28 Uptime Kuma monitors up
-- Proxmox host **pve**: Proxmox VE 9.3.1, up 8h 18m, RAM 61.5 GB of 91.7 GB
-- TrueNAS pools: Safety 89%, protected 32%, tank 90%, tank2 64%
+- Proxmox host **pve**: Proxmox VE 9.3.1, up 1d 8h, RAM 62.6 GB of 91.7 GB
+- TrueNAS pools: Safety 90%, protected 32%, tank 90%, tank2 65%
 
 !!! warning "Needs a look"
 
@@ -21,7 +21,7 @@ Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 23, 202
 
 ## This week in the lab
 
-Recent changes include adding container CT 140 unreal-dev, upgrading VM 205 ES with 16 cores, 32 GB RAM, and a new 200 GB disk, and increasing CPU cores for CT 108 plex. Multiple services experienced failures involving exit codes or timeouts, particularly affecting unifi-os-server, frigate, and discord.
+The past week saw significant resource expansions for CT 108 plex, VM 205 ES, and CT 140 unreal-dev, alongside a kernel update on the Proxmox host and the removal of passed-through devices from several containers. Multiple incidents were recorded for unifi-os-server, frigate, and jarvis-discord, which consistently failed with exit codes or timeouts, while new Caddy sites were added for nv.example.com and chat.example.com.
 
 **2026-12-23**
 
@@ -55,9 +55,3 @@ Recent changes include adding container CT 140 unreal-dev, upgrading VM 205 ES w
 - VM 205 ES: new disk scsi1 (200 GB on vm3)
 - New Caddy site: chat.example.com → lan-host-3:8080
 - Incident: jarvis-discord failed on discord (exit-code)
-
-**2026-12-16**
-
-- New container: CT 140 unreal-dev at unreal-dev
-- Incident: forgejo failed on forgejo (exit-code)
-- Incident: frigate failed on frigate (timeout)
