@@ -2,6 +2,11 @@
 
 What changed in the lab, newest first, found by comparing each night's snapshot with the one before.
 
+## 2026-12-25
+
+- CT 108 plex: disk rootfs 32 GB on vm1 → 48 GB on vm1
+- Incident: 15457b7c4af10ab497fc86672fa844e9ae86898290269b47197bbc125e310fd5-1448db97f41dccbc failed on unifi-os-server (exit-code)
+
 ## 2026-12-23
 
 - CT 108 plex: CPU 2 → 8 cores

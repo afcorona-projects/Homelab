@@ -4,24 +4,31 @@
 
     These pages document a home lab and are written every night by Jarvis, a self-hosted assistant that reads Proxmox, TrueNAS, Uptime Kuma, Caddy and Loki. This copy is published from the private one: LAN addresses are swapped for machine names, the home domain is example.com, and private notes stay at home.
 
-Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 24, 2026 5:15 AM**.
+Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 25, 2026 5:15 AM**.
 
 ## Right now
 
 - **23** of 29 containers and VMs running
-- **27** of 28 Uptime Kuma monitors up
-- Proxmox host **pve**: Proxmox VE 9.3.1, up 1d 8h, RAM 62.6 GB of 91.7 GB
-- TrueNAS pools: Safety 90%, protected 32%, tank 90%, tank2 65%
+- **23** of 28 Uptime Kuma monitors up
+- Proxmox host **pve**: Proxmox VE 9.3.1, up 9h 12m, RAM 57.8 GB of 91.7 GB
+- TrueNAS pools: Safety 92%, protected 32%, tank 90%, tank2 65%
 
 !!! warning "Needs a look"
 
-    - CT 124 ersatztv is stopped, but it's set to start at boot
-    - CT 138 dispatcharr is stopped, but it's set to start at boot
-    - Uptime Kuma: ErsatzTV is down
+    - Uptime Kuma: bazarr is down
+    - Uptime Kuma: qbittorrent is down
+    - Uptime Kuma: radarr is down
+    - Uptime Kuma: sabnzbd is down
+    - Uptime Kuma: sonarr is down
 
 ## This week in the lab
 
-The past week saw significant resource expansions for CT 108 plex, VM 205 ES, and CT 140 unreal-dev, alongside a kernel update on the Proxmox host and the removal of passed-through devices from several containers. Multiple incidents were recorded for unifi-os-server, frigate, and jarvis-discord, which consistently failed with exit codes or timeouts, while new Caddy sites were added for nv.example.com and chat.example.com.
+Multiple incidents occurred on the unifi-os-server and discord services across several days, alongside failed services on frigate and jarvis-discord. Resource allocations were significantly increased for CT 108 plex, CT 130 openwebui, VM 205 ES, and the Unreal Dev container, while passed-through devices were removed from several containers. The Proxmox host kernel was updated, and two new Caddy sites were configured for the domain example.com.
+
+**2026-12-25**
+
+- CT 108 plex: disk rootfs 32 GB on vm1 → 48 GB on vm1
+- Incident: 15457b7c4af10ab497fc86672fa844e9ae86898290269b47197bbc125e310fd5-1448db97f41dccbc failed on unifi-os-server (exit-code)
 
 **2026-12-23**
 
