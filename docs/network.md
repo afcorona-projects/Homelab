@@ -1,6 +1,6 @@
 # Network and routes
 
-Caddy (CT 101) sites, from the copy of its Caddyfile taken Dec 25, 2026 5:10 AM.
+Caddy (CT 101) sites, from the copy of its Caddyfile taken Dec 26, 2026 5:10 AM.
 
 ```mermaid
 flowchart LR
@@ -10,9 +10,9 @@ flowchart LR
   nrom_example_com["rom.example.com"] --> caddy
   caddy --> nromm["CT 116 romm<br/>romm"]
   nabs_example_com["abs.example.com"] --> caddy
-  caddy --> nlan_host_4_13378["lan-host-4:13378"]
+  caddy --> nlan_host_3_13378["lan-host-3:13378"]
   nchat_example_com["chat.example.com"] --> caddy
-  caddy --> nlan_host_3_8080["lan-host-3:8080"]
+  caddy --> nlan_host_4_8080["lan-host-4:8080"]
   nnv_example_com["nv.example.com"] --> caddy
   caddy --> nlan_host_2_4533["lan-host-2:4533"]
   nha_example_com["ha.example.com"] --> caddy
@@ -33,8 +33,8 @@ flowchart LR
 |---|---|---|---|
 | jf.example.com | jellyfin:8096 | [CT 109 jellyfin](guests/ct-109.md) |  |
 | rom.example.com | romm | [CT 116 romm](guests/ct-116.md) |  |
-| abs.example.com | lan-host-4:13378 |  |  |
-| chat.example.com | lan-host-3:8080 |  |  |
+| abs.example.com | lan-host-3:13378 |  |  |
+| chat.example.com | lan-host-4:8080 |  |  |
 | nv.example.com | lan-host-2:4533 |  |  |
 | ha.example.com | ha:80 | [VM 203 ha](guests/vm-203.md) | home only, DNS challenge |
 | frigate.example.com | frigate:8971 | [CT 119 frigate](guests/ct-119.md) | home only, DNS challenge |
@@ -53,7 +53,7 @@ flowchart LR
 
 | Monitor | Address | Status | Machine |
 |---|---|---|---|
-| bazarr | http://arr:6767 | down | [VM 200 arr](guests/vm-200.md) |
+| bazarr | http://arr:6767 | up | [VM 200 arr](guests/vm-200.md) |
 | ErsatzTV | http://ersatztv:8409 | up | [CT 124 ersatztv](guests/ct-124.md) |
 | Frigate | http://frigate:5000 | up | [CT 119 frigate](guests/ct-119.md) |
 | Grafana | http://lan-host-7:3000 | up |  |
@@ -73,11 +73,11 @@ flowchart LR
 | plex | http://plex:32400/identity | up | [CT 108 plex](guests/ct-108.md) |
 | Plexseerr | http://lan-host-5:5055 | up |  |
 | prowlarr | http://arr:9696 | up | [VM 200 arr](guests/vm-200.md) |
-| qbittorrent | http://arr:8080 | down | [VM 200 arr](guests/vm-200.md) |
-| radarr | http://arr:7878 | down | [VM 200 arr](guests/vm-200.md) |
+| qbittorrent | http://arr:8080 | up | [VM 200 arr](guests/vm-200.md) |
+| radarr | http://arr:7878 | up | [VM 200 arr](guests/vm-200.md) |
 | romm | http://romm | up | [CT 116 romm](guests/ct-116.md) |
-| sabnzbd | http://arr:8085 | down | [VM 200 arr](guests/vm-200.md) |
+| sabnzbd | http://arr:8085 | up | [VM 200 arr](guests/vm-200.md) |
 | SearXNG | http://searxng:8888/healthz | up | [CT 132 searxng](guests/ct-132.md) |
-| sonarr | http://arr:8989 | down | [VM 200 arr](guests/vm-200.md) |
+| sonarr | http://arr:8989 | up | [VM 200 arr](guests/vm-200.md) |
 | Tautulli | http://lan-host-11:8181 | up |  |
 | UniFi OS | https://unifi-os-server:11443 | up | [CT 120 unifi-os-server](guests/ct-120.md) |

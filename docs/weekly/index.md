@@ -8,9 +8,9 @@ Since Sun Dec 20, 5:15 AM:
 
 - Backups: no backup ran this week; 21 guests with no backup in 8 days
 - Disks: 2 problems this week: TrueNAS warning: homepage: API key has been revoked and must either be renewed or deleted. Revoke reason: Attempt to use over an insecure transport. Once the maintenance is complete, API client configuration must be u; ZFS pool bad2 on pve: /dev/disk/by-id/ata-CT500MX500SSD1_2213E621E335-part1 has errors (write 2)
-- Storage: Safety (TrueNAS) 92% (+63.8 GB this week), full in about 1 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 50% (−30.4 GB this week), full in about 23 weeks at this rate; protected (TrueNAS) 32%; rpool (Proxmox host) 47%; tank (TrueNAS) 90%; tank2 (TrueNAS) 65% (+269.9 GB this week), full in about 10 weeks at this rate; vm1 (Proxmox host) 28% (−3.7 GB this week), full in about 24 weeks at this rate; vm2 (Proxmox host) 47% (+91.7 GB this week), full in about 20 weeks at this rate; vm3 (Proxmox host) 7% (+4.3 GB this week)
-- Library: 11 new movies (2 in 4K), 171 new episodes of 4 shows, 169 of 834 movies still without Latin American Spanish
-- Docker images: 7 of 20 containers with a newer image waiting (hassio_observer, patchmon-database-1, patchmon-guacd-1, patchmon-redis-1, handbrake, …); you updated 5 this week
+- Storage: Safety (TrueNAS) 92% (+64.3 GB this week), full in about 1 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 45% (−54.1 GB this week); protected (TrueNAS) 32%; rpool (Proxmox host) 47%; tank (TrueNAS) 90%; tank2 (TrueNAS) 65% (+283.1 GB this week), full in about 10 weeks at this rate; vm1 (Proxmox host) 28% (−5.1 GB this week), full in about 24 weeks at this rate; vm2 (Proxmox host) 47% (+91.6 GB this week), full in about 24 weeks at this rate; vm3 (Proxmox host) 7% (+2.1 GB this week)
+- Library: 12 new movies (2 in 4K), 172 new episodes of 5 shows, 169 of 835 movies still without Latin American Spanish
+- Docker images: 8 of 25 containers with a newer image waiting (hassio_observer, patchmon-database-1, patchmon-guacd-1, patchmon-redis-1, handbrake, …); you updated 6 this week
 - Changes: 8 in the lab
 - Incidents: 5 (15457b7c4af10ab497fc86672fa844e9ae86898290269b47197bbc125e310fd5-1448db97f41dccbc failed on unifi-os-server (exit-code); frigate failed on frigate (timeout), and 3 other services; 15457b7c4af10ab497fc86672fa844e9ae86898290269b47197bbc125e310fd5-c16d30772ab5eb5 failed on unifi-os-server (exit-code), and 4 other services)
 

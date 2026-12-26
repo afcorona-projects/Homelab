@@ -37,7 +37,7 @@ What changed in the lab, newest first, found by comparing each night's snapshot 
 - VM 205 ES: CPU 8 → 16 cores
 - VM 205 ES: RAM 16 GB → 32 GB
 - VM 205 ES: new disk scsi1 (200 GB on vm3)
-- New Caddy site: chat.example.com → lan-host-3:8080
+- New Caddy site: chat.example.com → lan-host-4:8080
 - Incident: jarvis-discord failed on discord (exit-code)
 
 ## 2026-12-16
@@ -216,7 +216,7 @@ What changed in the lab, newest first, found by comparing each night's snapshot 
 
 ## 2026-11-10
 
-- New Caddy site: abs.example.com → lan-host-4:13378
+- New Caddy site: abs.example.com → lan-host-3:13378
 
 ## 2026-11-09
 
