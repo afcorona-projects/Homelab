@@ -4,20 +4,20 @@
 
     These pages document a home lab and are written every night by Jarvis, a self-hosted assistant that reads Proxmox, TrueNAS, Uptime Kuma, Caddy and Loki. This copy is published from the private one: LAN addresses are swapped for machine names, the home domain is example.com, and private notes stay at home.
 
-Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 26, 2026 5:15 AM**.
+Jarvis keeps these pages up to date from the lab itself. Last run: **Dec 27, 2026 5:15 AM**.
 
 ## Right now
 
 - **23** of 29 containers and VMs running
 - **28** of 28 Uptime Kuma monitors up
-- Proxmox host **pve**: Proxmox VE 9.3.1, up 1d 9h, RAM 62.8 GB of 91.7 GB
-- TrueNAS pools: Safety 92%, protected 32%, tank 90%, tank2 65%
+- Proxmox host **pve**: Proxmox VE 9.3.1, up 2d 9h, RAM 63.8 GB of 91.7 GB
+- TrueNAS pools: Safety 93%, protected 32%, tank 90%, tank2 65%
 
 Nothing needs a look.
 
 ## This week in the lab
 
-This week saw significant resource adjustments, including expanding the CT 108 Plex root disk to 48 GB, increasing its CPU cores to eight, and raising RAM for the Unreal dev container, while also updating the host kernel. Multiple services experienced instability with repeated failures on the unifi-os-server and Frigate, and a new Caddy site was added to the infrastructure.
+Plex received CPU and disk upgrades while several containers had their passed-through devices removed, and Unreal dev RAM was doubled. The Proxmox host kernel was updated, but the Unifi OS server experienced multiple repeated exit-code failures alongside issues with Frigate and a Discord service.
 
 **2026-12-25**
 
@@ -44,7 +44,3 @@ This week saw significant resource adjustments, including expanding the CT 108 P
 **2026-12-20**
 
 - Incident: jarvis-discord failed on discord (exit-code), and 1 other service
-
-**2026-12-19**
-
-- New Caddy site: nv.example.com → lan-host-2:4533

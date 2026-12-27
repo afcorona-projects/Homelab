@@ -1,6 +1,6 @@
 # Network and routes
 
-Caddy (CT 101) sites, from the copy of its Caddyfile taken Dec 26, 2026 5:10 AM.
+Caddy (CT 101) sites, from the copy of its Caddyfile taken Dec 27, 2026 5:10 AM.
 
 ```mermaid
 flowchart LR
@@ -10,11 +10,11 @@ flowchart LR
   nrom_example_com["rom.example.com"] --> caddy
   caddy --> nromm["CT 116 romm<br/>romm"]
   nabs_example_com["abs.example.com"] --> caddy
-  caddy --> nlan_host_3_13378["lan-host-3:13378"]
+  caddy --> nlan_host_2_13378["lan-host-2:13378"]
   nchat_example_com["chat.example.com"] --> caddy
-  caddy --> nlan_host_4_8080["lan-host-4:8080"]
+  caddy --> nlan_host_3_8080["lan-host-3:8080"]
   nnv_example_com["nv.example.com"] --> caddy
-  caddy --> nlan_host_2_4533["lan-host-2:4533"]
+  caddy --> nlan_host_4_4533["lan-host-4:4533"]
   nha_example_com["ha.example.com"] --> caddy
   caddy --> nha_80["VM 203 ha<br/>ha:80"]
   nfrigate_example_com["frigate.example.com"] --> caddy
@@ -33,9 +33,9 @@ flowchart LR
 |---|---|---|---|
 | jf.example.com | jellyfin:8096 | [CT 109 jellyfin](guests/ct-109.md) |  |
 | rom.example.com | romm | [CT 116 romm](guests/ct-116.md) |  |
-| abs.example.com | lan-host-3:13378 |  |  |
-| chat.example.com | lan-host-4:8080 |  |  |
-| nv.example.com | lan-host-2:4533 |  |  |
+| abs.example.com | lan-host-2:13378 |  |  |
+| chat.example.com | lan-host-3:8080 |  |  |
+| nv.example.com | lan-host-4:4533 |  |  |
 | ha.example.com | ha:80 | [VM 203 ha](guests/vm-203.md) | home only, DNS challenge |
 | frigate.example.com | frigate:8971 | [CT 119 frigate](guests/ct-119.md) | home only, DNS challenge |
 | jarvis.example.com | openwebui:8080 | [CT 130 openwebui](guests/ct-130.md) | home only, DNS challenge |
@@ -65,7 +65,7 @@ flowchart LR
 | Komga | http://lan-host-9:25600 | up |  |
 | Loki | http://lan-host-7:3100/ready | up |  |
 | n8n | http://n8n:5678/healthz | up | [CT 128 n8n](guests/ct-128.md) |
-| Navidrome | http://lan-host-2:4533 | up |  |
+| Navidrome | http://lan-host-4:4533 | up |  |
 | ntfy | http://lan-host-10/v1/health | up |  |
 | ntfy | http://lan-host-10 | up |  |
 | openwebui | http://openwebui:8080/health | up | [CT 130 openwebui](guests/ct-130.md) |
