@@ -2,6 +2,18 @@
 
 Every Sunday at 5:15 AM Jarvis writes up the lab's week: backups, disks, storage, the library, changes and incidents, and sends the note to your phone.
 
+## This week so far
+
+Since Sun Dec 27, 5:15 AM:
+
+- Backups: no backup ran this week; 21 guests with no backup in 8 days
+- Disks: 1 problem this week: TrueNAS warning: homepage: API key has been revoked and must either be renewed or deleted. Revoke reason: Attempt to use over an insecure transport. Once the maintenance is complete, API client configuration must be u
+- Storage: Safety (TrueNAS) 94% (+60.1 GB this week), full in about 1 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 43% (−62 GB this week); protected (TrueNAS) 32%; rpool (Proxmox host) 47%; tank (TrueNAS) 90%; tank2 (TrueNAS) 66% (+305.8 GB this week), full in about 12 weeks at this rate; vm1 (Proxmox host) 30% (+14.5 GB this week), full in about 20 weeks at this rate; vm2 (Proxmox host) 47% (+91.2 GB this week); vm3 (Proxmox host) 8% (+11.1 GB this week)
+- Library: 1 new movie (0 in 4K), 72 new episodes of 2 shows, 170 of 837 movies still without Latin American Spanish
+- Docker images: 10 of 25 containers with a newer image waiting (hassio_observer, patchmon-database-1, patchmon-guacd-1, patchmon-redis-1, handbrake, …)
+- Changes: none
+- Incidents: none
+
 ## Past weeks
 
 | Week ending | Backups | Disks | Changes | Incidents |
