@@ -8,8 +8,8 @@ Since Sun Dec 27, 5:15 AM:
 
 - Backups: no backup ran this week; 21 guests with no backup in 8 days
 - Disks: 1 problem this week: TrueNAS warning: homepage: API key has been revoked and must either be renewed or deleted. Revoke reason: Attempt to use over an insecure transport. Once the maintenance is complete, API client configuration must be u
-- Storage: Safety (TrueNAS) 96% (+59.3 GB this week), full in about 1 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 22% (−118.9 GB this week); protected (TrueNAS) 32%; rpool (Proxmox host) 47%; tank (TrueNAS) 90%; tank2 (TrueNAS) 67% (+379.1 GB this week), full in about 12 weeks at this rate; vm1 (Proxmox host) 34% (+44.7 GB this week), full in about 15 weeks at this rate; vm2 (Proxmox host) 47%, full in about 24 weeks at this rate; vm3 (Proxmox host) 9% (+14.5 GB this week)
-- Library: 7 new movies (3 in 4K), 110 new episodes of 6 shows, 171 of 842 movies still without Latin American Spanish
+- Storage: Safety (TrueNAS) 96% (+53.5 GB this week), full in about 1 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 32% (−97.7 GB this week); protected (TrueNAS) 32%; rpool (Proxmox host) 47%; tank (TrueNAS) 90% (+1.9 GB this week); tank2 (TrueNAS) 67% (+328.5 GB this week), full in about 12 weeks at this rate; vm1 (Proxmox host) 34% (+56.3 GB this week), full in about 15 weeks at this rate; vm2 (Proxmox host) 47%, full in about 16 weeks at this rate; vm3 (Proxmox host) 9% (+16.3 GB this week)
+- Library: 8 new movies (4 in 4K), 110 new episodes of 6 shows, 171 of 843 movies still without Latin American Spanish
 - Docker images: 13 of 25 containers with a newer image waiting (hassio_observer, patchmon-database-1, patchmon-guacd-1, patchmon-redis-1, handbrake, …)
 - Changes: none
 - Incidents: none
