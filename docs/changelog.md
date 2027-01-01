@@ -2,6 +2,10 @@
 
 What changed in the lab, newest first, found by comparing each night's snapshot with the one before.
 
+## 2027-01-01
+
+- Incident: wtmpdb-update-boot failed on arr (exit-code)
+
 ## 2026-12-25
 
 - CT 108 plex: disk rootfs 32 GB on vm1 → 48 GB on vm1

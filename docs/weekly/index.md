@@ -8,11 +8,11 @@ Since Sun Dec 27, 5:15 AM:
 
 - Backups: no backup ran this week; 21 guests with no backup in 8 days
 - Disks: 1 problem this week: TrueNAS warning: homepage: API key has been revoked and must either be renewed or deleted. Revoke reason: Attempt to use over an insecure transport. Once the maintenance is complete, API client configuration must be u
-- Storage: Safety (TrueNAS) 96% (+53.5 GB this week), full in about 1 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 32% (−97.7 GB this week); protected (TrueNAS) 32%; rpool (Proxmox host) 47%; tank (TrueNAS) 90% (+1.9 GB this week); tank2 (TrueNAS) 67% (+328.5 GB this week), full in about 12 weeks at this rate; vm1 (Proxmox host) 34% (+56.3 GB this week), full in about 15 weeks at this rate; vm2 (Proxmox host) 47%, full in about 16 weeks at this rate; vm3 (Proxmox host) 9% (+16.3 GB this week)
-- Library: 8 new movies (4 in 4K), 110 new episodes of 6 shows, 171 of 843 movies still without Latin American Spanish
-- Docker images: 13 of 25 containers with a newer image waiting (hassio_observer, patchmon-database-1, patchmon-guacd-1, patchmon-redis-1, handbrake, …)
+- Storage: Safety (TrueNAS) 97% (+52.6 GB this week), full in about 1 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 34% (−72.9 GB this week); protected (TrueNAS) 32%; rpool (Proxmox host) 47%; tank (TrueNAS) 90%; tank2 (TrueNAS) 67% (+393.6 GB this week), full in about 12 weeks at this rate; vm1 (Proxmox host) 37% (+82.7 GB this week), full in about 12 weeks at this rate; vm2 (Proxmox host) 47%, full in about 16 weeks at this rate; vm3 (Proxmox host) 9% (+18.8 GB this week)
+- Library: 10 new movies (5 in 4K), 147 new episodes of 7 shows, 171 of 845 movies still without Latin American Spanish
+- Docker images: 6 of 25 containers with a newer image waiting (hassio_observer, patchmon-database-1, patchmon-guacd-1, patchmon-redis-1, handbrake, …); you updated 7 this week
 - Changes: none
-- Incidents: none
+- Incidents: 1 (wtmpdb-update-boot failed on arr (exit-code))
 
 ## Past weeks
 

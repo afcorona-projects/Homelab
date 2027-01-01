@@ -1,0 +1,1 @@
+--8<-- "incidents/2027-01-01-0431-wtmpdb-update-boot-failed.md"
