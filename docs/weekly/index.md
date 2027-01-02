@@ -8,9 +8,9 @@ Since Sun Dec 27, 5:15 AM:
 
 - Backups: no backup ran this week; 21 guests with no backup in 8 days
 - Disks: 1 problem this week: TrueNAS warning: homepage: API key has been revoked and must either be renewed or deleted. Revoke reason: Attempt to use over an insecure transport. Once the maintenance is complete, API client configuration must be u
-- Storage: Safety (TrueNAS) 97% (+52.6 GB this week), full in about 1 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 34% (−72.9 GB this week); protected (TrueNAS) 32%; rpool (Proxmox host) 47%; tank (TrueNAS) 90%; tank2 (TrueNAS) 67% (+393.6 GB this week), full in about 12 weeks at this rate; vm1 (Proxmox host) 37% (+82.7 GB this week), full in about 12 weeks at this rate; vm2 (Proxmox host) 47%, full in about 16 weeks at this rate; vm3 (Proxmox host) 9% (+18.8 GB this week)
-- Library: 10 new movies (5 in 4K), 147 new episodes of 7 shows, 171 of 845 movies still without Latin American Spanish
-- Docker images: 6 of 25 containers with a newer image waiting (hassio_observer, patchmon-database-1, patchmon-guacd-1, patchmon-redis-1, handbrake, …); you updated 7 this week
+- Storage: Safety (TrueNAS) 98% (+55.8 GB this week), full in about 1 weeks at this rate; bad1 (Proxmox host) 0%; bad2 (Proxmox host) 30% (−67.8 GB this week); protected (TrueNAS) 32%; rpool (Proxmox host) 47%; tank (TrueNAS) 90% (+14.8 GB this week); tank2 (TrueNAS) 67% (+438.4 GB this week), full in about 11 weeks at this rate; vm1 (Proxmox host) 38% (+86.8 GB this week), full in about 12 weeks at this rate; vm2 (Proxmox host) 47%, full in about 17 weeks at this rate; vm3 (Proxmox host) 9% (+19.6 GB this week)
+- Library: 11 new movies (6 in 4K), 169 new episodes of 13 shows, 171 of 845 movies still without Latin American Spanish
+- Docker images: 8 of 25 containers with a newer image waiting (hassio_observer, patchmon-database-1, patchmon-guacd-1, patchmon-redis-1, handbrake, …); you updated 9 this week
 - Changes: none
 - Incidents: 1 (wtmpdb-update-boot failed on arr (exit-code))
 
